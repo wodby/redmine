@@ -21,8 +21,8 @@ concurrency:
 env:
   # Redmine's fully supported release line and the previous one, which still
   # gets security and bug fixes.
-  REDMINE70: '7.0.3'
-  REDMINE61: '6.1.6'
+  REDMINE70: '7.0.4'
+  REDMINE61: '6.1.7'
 
 jobs:
   setup:

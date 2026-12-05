@@ -2,7 +2,7 @@
 
 # A Redmine release, such as 7.0.3. Its first two parts name the release line
 # the image is published for (7.0).
-REDMINE_VER ?= 7.0.3
+REDMINE_VER ?= 7.0.4
 REDMINE_VER_MINOR := $(basename $(REDMINE_VER))
 
 TAG ?= $(REDMINE_VER_MINOR)
